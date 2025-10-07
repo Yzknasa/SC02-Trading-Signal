@@ -1,11 +1,11 @@
 import time
 import requests
 # End point
-url = "https://contract.mexc.com/api/v1/contract/kline/"
-symbol = "BTC_USDT"
-prices = []
+    url = "https://contract.mexc.com/api/v1/contract/kline/"
+    symbol = "BTC_USDT"
+    prices = []
 
-def caculate_ema(prices, period=10):
+def calculate_ema(prices, period=10):
     if len(prices) == 10:
         sma = sum(prices) / period
         ema = sma
