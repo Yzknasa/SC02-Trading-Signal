@@ -11,7 +11,7 @@ def calculate_ema(prices, period=10):
         ema = sma
     smoothing = 2 / (period + 1)
     for price in prices:
-        ema = (price[-1] - ema) * smoothing + ema
+        ema = (price[-1] - ema) * smoothing + em
         return ema
 
 while True:
